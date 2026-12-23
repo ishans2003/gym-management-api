@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.env
+altas-credentials.env
+backend-explained.html
+PROJECT_GUIDE.md
