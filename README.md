@@ -27,8 +27,8 @@ Node.js 26 · Express 5 · MongoDB + Mongoose · JSON Web Tokens · bcrypt · No
 ### Setup
 
 ```bash
-git clone https://github.com/ishans2003/IK.git
-cd IK/gym/backend
+git clone https://github.com/ishans2003/gym-management-api.git
+cd gym-management-api/gym/backend
 npm install
 ```
 
